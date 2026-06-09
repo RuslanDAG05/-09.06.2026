@@ -1,0 +1,6 @@
+name = input("Как Вас Зовут ?:")
+surname = input("Ваша Фамилия:")
+age = input("Ваш Возраст:")
+print(f"Привет, {name}! ")
+print(f"Твоя Фамилия {surname} !")
+print(f"Тебе {age} Лет!")
